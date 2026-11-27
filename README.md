@@ -1,7 +1,6 @@
 # agent-tool-tracer
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-agent-tool-tracer)](https://pypi.org/project/trysac-agent-tool-tracer/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-agent-tool-tracer)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u024-agent-tool-tracer/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u024-agent-tool-tracer/actions/workflows/ci.yml)
 
 Trace every tool call of an agent with redacted arguments, results, timing, cost and errors to JSONL, and render runs as escaped Mermaid sequence diagrams
@@ -15,10 +14,12 @@ and renders a run as a Mermaid sequence diagram that tool output cannot break.
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-agent-tool-tracer
+pip install "git+https://github.com/Trysac/u024-agent-tool-tracer"
 # or
-uv add trysac-agent-tool-tracer
+uv add "git+https://github.com/Trysac/u024-agent-tool-tracer"
 ```
 
 Requires Python 3.10 or newer. No runtime dependencies.
